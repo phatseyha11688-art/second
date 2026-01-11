@@ -1,0 +1,25 @@
+/* Center everything on the screen */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* Prevents scrollbars if the button jumps near edges */
+}
+
+.wrapper {
+  text-align: center;
+}
+
+.gif {
+  max-width: 80%; /* Ensures the GIF isn't too big for phone screens */
+  height: auto;
+}
+
+/* The button styling */
+.no-btn {
+  position: absolute; /* Allows the JS to move it anywhere */
+  transition: 0.2s ease; /* Makes the jump look smoother */
+  touch-action: none; /* Prevents phone zooming/scrolling when tapping button */
+}
